@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #f8f9fa; 
+  min-height: 100vh;
+}
+
+.header {
+  padding: 30px;
+  background: linear-gradient(135deg, #16a085, #f1c40f); 
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.footer {
+  padding: 15px;
+  text-align: center;
+  background: #ececec;
+  margin-top: 40px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.form-container {
+  width: 50%;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 35px 30px;
+  border-radius: 15px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 35px rgba(0, 0, 0, 0.12);
+}
+
+.form-container h3 {
+  margin-bottom: 25px;
+  text-align: center;
+  color: #16a085;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.contact-form label {
+  margin: 10px 0 5px;
+  display: block;
+  font-weight: 500;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #16a085;
+  box-shadow: 0 0 8px rgba(22, 160, 133, 0.3);
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #16a085, #f1c40f);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #138d75, #d4ac0d);
+  transform: scale(1.03);
+}
+
+.error-text {
+  color: #e53935;
+  font-size: 13px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.success-message {
+  margin-top: 15px;
+  color: #27ae60;
+  font-weight: bold;
+  text-align: center;
+  font-size: 14px;
+}
+@media (max-width: 1440px) { .form-container { width: 55%; } }
+@media (max-width: 1080px) { .form-container { width: 60%; } }
+@media (max-width: 720px)  { .form-container { width: 80%; } }
+@media (max-width: 480px)  { .form-container { width: 90%; padding: 20px; } }
